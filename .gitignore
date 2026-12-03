@@ -1,0 +1,21 @@
+# ไฟล์เกมทั้งก้อน: ใหญ่ และ Git ดูว่าอะไรเปลี่ยนไม่ได้ (ตัวจริงอยู่บน Roblox)
+*.rbxl
+*.rbxlx
+*.rbxm
+*.rbxmx
+*.lock.rbxl
+*.lock.rbxlx
+
+# ไลบรารีจาก Wally: สร้างใหม่ได้ด้วย `wally install`
+# (ส่วน wally.lock ต้อง commit ด้วย ห้ามใส่ในนี้)
+Packages/
+ServerPackages/
+DevPackages/
+
+# สร้างใหม่ได้อัตโนมัติ
+sourcemap.json
+roblox.yml
+
+# ไฟล์ของระบบ
+.DS_Store
+Thumbs.db

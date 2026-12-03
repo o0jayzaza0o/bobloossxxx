@@ -1,0 +1,10 @@
+# เวอร์ชันเครื่องมือของทีม: ทุกคนรัน `rokit install` แล้วจะได้เวอร์ชันตรงกันทั้งหมด
+# ถ้าจะอัปเดตเวอร์ชัน ให้แก้ไฟล์นี้ผ่าน PR อย่าให้แต่ละคนอัปเดตเอง
+# ตรวจสอบล่าสุด: 2026-12-03
+
+[tools]
+rojo = "rojo-rbx/rojo@7.7.1"
+wally = "UpliftGames/wally@0.3.2"
+selene = "Kampfkarren/selene@0.33.0"
+stylua = "JohnnyMorganz/StyLua@2.6.0"
+lune = "lune-org/lune@0.11.2"
